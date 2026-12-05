@@ -1,5 +1,3 @@
-> **Upstream Attribution:** Vanthex English Edition of [openJiuwen-ai/agent-core](https://github.com/openJiuwen-ai/agent-core), originally developed by its upstream authors and distributed under the **Apache-2.0** license. All original `LICENSE`, `NOTICE`, and copyright notices are preserved intact.
-
 <p align="center">
   <a href="https://vanthex.io">
     <img src="./assets/vanthex-logo.png" alt="Vanthex Logo" width="220" />
